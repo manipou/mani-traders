@@ -1,0 +1,10 @@
+{
+    "Sell": "Sell",
+    "SellEverything": "Sell Everything",
+    "Notify": {
+        "Error": "Error",
+        "Success": "Success",
+        "ItemSold": "You sold %s for %s",
+        "SomethingWentWrong": "Something went wrong"
+    }
+}

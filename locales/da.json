@@ -1,0 +1,10 @@
+{
+    "Sell": "Sælg",
+    "SellEverything": "Sælg alt",
+    "Notify": {
+        "Error": "Fejl",
+        "Success": "Success",
+        "ItemSold": "Du solgte %s for %s",
+        "SomethingWentWrong": "Noget gik galt"
+    }
+}
